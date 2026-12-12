@@ -183,59 +183,53 @@ $$
 \end{aligned}
 $$
 
-となる。回転座標系で運動を見ると、実際に働く力 $F$ のほかに、2種類の項が加わったように見える。
-
-- **コリオリ力** $\bigl(2m\omega\dot y'',\ -2m\omega\dot x'',\ 0\bigr)$：速度 $(\dot x'',\dot y'')$ と内積をとると $2m\omega(\dot x''\dot y''-\dot y''\dot x'')=0$ になるので、速度に垂直な向きである。回転座標系で動いている物体にだけ働き、仕事をしない。
-- **遠心力** $\bigl(m\omega^2x'',\ m\omega^2y'',\ 0\bigr)$：回転軸（$z''$ 軸）から遠ざかる向きで、大きさは軸からの距離 $\sqrt{x''^2+y''^2}$ に比例する。止まっている物体にも働く。
-
-これらは、物体どうしの相互作用から生じる力ではなく、回転する座標系から見たために現れる**慣性力**（見かけの力）である。コリオリ力の成分を、$\boldsymbol{\omega}=(0,0,\omega)$ と速度 $\boldsymbol{v}'$ の外積 $-2m\boldsymbol{\omega}\times\boldsymbol{v}'$ の成分と見比べると、一致することが確認できる。
-
-
-**地球に当てはめる**　地上の座標系を、地球の自転とともに回る座標系とみなす（地球の公転は無視する）。自転の角速度の大きさは $\omega=2\pi/(1\text{恒星日})\approx7.29\times10^{-5}\ \mathrm{rad/s}$ である。ここでは自転軸が $z$ 軸ではなく傾いているので、座標軸をとり直す。
-
-まず、(4) 式の $(x',y',z')$ を、自転軸に沿った座標 $(x'',y'',z'')$ に読み替える。$z''$ 軸を自転軸（北極の向き）、$x''$ 軸を観測点での東向きにとり、$y''$ 軸は右手系になるように選ぶ。すると (4) 式のコリオリ力は
+となる。回転座標系で運動を見ると、実際に働く力 $F$ 以外に2種類の力が加わったように見える。これらは、以下の通り第2項目は**コリオリ力** $\bm{F}_{\mathrm{cor}}$、第３項目は**遠心力** $\bm{F}_{\mathrm{cen}}$ と呼ばれている。
 
 $$
-\text{コリオリ力}=\bigl(2m\omega\dot y'',\ -2m\omega\dot x'',\ 0\bigr)
+    \bm{F}_{\mathrm{cor}}=
+    (2m\omega\dot y'',-2m\omega\dot x'',0)、
+    \bm{F}_{\mathrm{cen}}=
+    (m\omega^2x'',m\omega^2y'',0)
 $$
 
-となる。
-
-次に、これを地上の座標 $(x,y,z)$（東向きに $x$、北向きに $y$、鉛直上向きに $z$）で表す。緯度を $\varphi$ とする。自転軸は子午面（南北と鉛直を含む面）の中にあり、地上から見ると、北向きに $\cos\varphi$、鉛直上向きに $\sin\varphi$ の割合で伸びている。東向きの軸は共通なので、速度の成分は
+これらは物体どうしの相互作用から生じる力ではなく、回転する座標系から見たために現れる**慣性力**（見かけの力）である。加えて、コリオリ力の形が先ほどの相対速度を同じものとなっていることから、以下のように書けることが分かる。
 
 $$
-\dot x''=\dot x,\qquad
-\dot y''=\dot y\sin\varphi-\dot z\cos\varphi,\qquad
-\dot z''=\dot y\cos\varphi+\dot z\sin\varphi
+    \bm{F}_{\mathrm{cor}}=
+    2m(\omega\dot y'',-\omega\dot x'',0)=
+    2m(\bm{v}''\times\bm{\omega})、
+    \bm{v}''=(\dot x'',\dot y'',\dot z'')
 $$
 
-と変換される。逆に、自転軸に沿った成分 $(V_x'',V_y'',V_z'')$ をもつ量の、地上の成分は
+また、遠心力についても大きさが
 
 $$
-V_x=V_x''、V_y=V_y''\sin\varphi+V_z''\cos\varphi、V_z=-V_y''\cos\varphi+V_z''\sin\varphi
+    |\bm{F}_{\mathrm{cen}}|=
+    m\omega^2\sqrt{x''^2+y''^2}=
+    m\omega(\omega|\bm{r}|\sin\theta)=
+    m\omega|\bm{v}_\mathrm{rel}|
 $$
 
-である。これをコリオリ力 $(V_x'',V_y'',V_z'')=(2m\omega\dot y'',\,-2m\omega\dot x'',\,0)$ に当てはめると、
+であり、$\bm{\omega}$ と $\bm{v}_\mathrm{rel}$ は直交していることから遠心力は $m(\bm{v}_\mathrm{rel}\times\bm{\omega})$ という形になっていると予想される。実際、計算してみると $\bm{F}_{\mathrm{cen}}$ に関係していることが分かる。
 
 $$
-\begin{aligned}
-V_x&=2m\omega\dot y''=2m\omega\,(\dot y\sin\varphi-\dot z\cos\varphi)\\
-V_y&=-2m\omega\dot x''\sin\varphi=-2m\omega\sin\varphi\,\dot x\\
-V_z&=2m\omega\dot x''\cos\varphi=2m\omega\cos\varphi\,\dot x
-\end{aligned}
+    m(\bm{v}_\mathrm{rel}\times\bm{\omega})＝
+    (m\omega(-\omega x''),-m\omega(\omega y''),0)=
+    -m\omega^2(x'',y'',0)=
+    -\bm{F}_{\mathrm{cen}}
 $$
 
-となる。すなわち地上でのコリオリ力は
+このことから、遠心力は以下のようになっている。
 
 $$
-\frac{F_{\mathrm{C}}}{m}=\bigl(2\omega\sin\varphi\,\dot y-2\omega\cos\varphi\,\dot z,\ \ -2\omega\sin\varphi\,\dot x,\ \ 2\omega\cos\varphi\,\dot x\bigr)
+    \bm{F}_{\mathrm{cen}}=
+    m(\bm{\omega}\times\bm{v}_\mathrm{rel})=
+    m\bm{\omega}\times(\bm{r}\times\bm{\omega})
 $$
 
-である。
 
-遠心力については、地球の中心から測った位置のうち一定の部分による項は、重力と合わせて「重力加速度 $g$」の中に含めてよい。残りの項は、$r/R$ 程度（$R$ は地球の半径、約 $6.4\times10^6\ \mathrm{m}$）しかないので、振り子のような小さな運動では無視できる。一方、コリオリ力は速度だけで決まり、原点の位置にはよらない。
 
-水平方向の運動だけを見ると（$\dot z$ を含む項を無視すると）、$\omega_z=\omega\sin\varphi$ として水平成分は $2\omega_z(\dot y,\,-\dot x)$ である。これは、水平な速度 $(\dot x,\dot y)$ を時計回りに $90^\circ$ 回した向きなので、北半球では、動く物体が進行方向に対して右へ曲げられる。南半球では $\omega_z<0$ になり、左へ曲げられる。赤道では水平方向の力は働かない。
+
 
 
 
