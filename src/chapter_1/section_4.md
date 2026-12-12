@@ -72,7 +72,49 @@ $$
     \dot z''=\dot z'
 $$
 
-となる。そして、もう一度微分すると
+となる。ここで、位置や力と違い速度の場合は余分に $\omega y''$ および $-\omega x''$ といったものが出てくるが、これは $\dot x'=\dot y'=0$ と質点が静止していた場合にも表れるため、座標系が回転したことで生じる K'' からの見かけの速度（**相対速度**）であると考えられる。そこで、この速度を
+
+$$
+    \bm{v}_{\mathrm{rel}}=
+    (\omega y'',-\omega x'',0)
+$$
+
+とおくと、このベクトルは
+
+$$
+    \bm{v}_{\mathrm{rel}}\cdot\bm{v}_{\mathrm{rel}}=
+    (\omega |\bm{r}|)^2、
+    \bm{v}_{\mathrm{rel}}\cdot\bm{r}=0
+$$
+
+というような性質を満たすことから、外積の形をしているものと予想される。例えば、ベクトル $\bm{a},\bm{b}$ が以下の図のようになっており
+$$
+    \bm{a}=(a_x,a_y,a_z)、\bm{b}=(b_x,b_y,b_z)
+$$
+
+とすると、外積 $\bm{b}$ は以下の形で表される。
+
+$$
+    \bm{c}=\bm{a}\times\bm{b}=
+    (a_yb_z-a_zb_y,a_zb_x-a_xb_z,a_xb_y-a_yb_x)
+$$
+
+<p align="center">
+    <img height="200px"  
+        style="background-color:white;"
+        src="images/cross_product.png">
+</p>
+
+試しに以下のように置いてみると、$\bm{c}=\bm{v}_{\mathrm{rel}}$ となることが分かる（ここで $\bm{\omega}$ は角速度ベクトルである）。そのため、$\bm{v}_{\mathrm{rel}}$ は外積の式に当てはめることで $\bm{v}_{\mathrm{rel}}=\bm{r}\times\bm{\omega}$ となる。
+
+$$
+    \bm{a}=\bm{r}=(x'',y'',z'')、
+    \bm{b}=\bm{\omega}=(0,0,\omega)
+$$
+
+
+
+そして、もう一度微分すると
 
 $$
     \ddot x''=
