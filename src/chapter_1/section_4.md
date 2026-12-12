@@ -35,63 +35,63 @@ $$
     F_y\cos\alpha+F_z\sin\alpha=F'_y
 $$
 
-となる。$x',z'$ についても同様なので、$m\ddot{x'}=F'_x$、$m\ddot{z'}=F'_z$ が成り立つ。そのため、運動方程式の形が変わらず慣性系となっていることが分かる。これを踏まえた上で、次に置き換えた慣性系を K として座標系 K' を K と原点を共有しており $z'$ 軸のまわりに一定の角速度 $\omega$ で回転する座標 $(X,Y,Z)$ で見ているものとする。K' の軸は、K の軸に対して時刻 $t$ に角 $\omega t$ だけ反時計回りに回っている。同じ点を K' から見ると、座標は逆に時計回りに回って見えるので、
+となる。$x',z'$ についても同様なので、$m\ddot{x'}=F'_x$、$m\ddot{z'}=F'_z$ が成り立つ。そのため、運動方程式の形が変わらず慣性系となっていることが分かる。これを踏まえた上で、次に置き換えた慣性系を K として座標系 K' を K と原点を共有しており $z'$ 軸のまわりに一定の角速度 $\omega$ で回転する座標 $(x'',y'',z'')$ で見ているものとする。K' の軸は、K の軸に対して時刻 $t$ に角 $\omega t$ だけ反時計回りに回っている。同じ点を K' から見ると、座標は逆に時計回りに回って見えるので、
 
 $$
-    X=x'\cos\omega t+y'\sin\omega t、
-    Y=-x'\sin\omega t+y'\cos\omega t、
-    Z=z'
+    x''=x'\cos\omega t+y'\sin\omega t、
+    y''=-x'\sin\omega t+y'\cos\omega t、
+    z''=z'
 $$
 
 である。 K' の軸に沿った成分は
 
 $$
-    F_X=F'_x\cos\omega t+F'_y\sin\omega t、F_Y=-F'_x\sin\omega t+F'_y\cos\omega t、
-    F_Z=F'_z
+    F_x''=F'_x\cos\omega t+F'_y\sin\omega t、F_y''=-F'_x\sin\omega t+F'_y\cos\omega t、
+    F_z''=F'_z
 $$
 
 である。そして、各成分を時間で微分すると
 
 $$
-    \dot X=
+    \dot x''=
     (\dot x'\cos\omega t+\dot y'\sin\omega t)+
     \omega(-x'\sin\omega t+y'\cos\omega t)=
     (\dot x'\cos\omega t+\dot y'\sin\omega t)+
-    \omega Y
+    \omega y''
 $$
 
 $$
-    \dot Y=
+    \dot y''=
     (-\dot x'\sin\omega t+\dot y'\cos\omega t)+
     \omega(-x'\cos\omega t-y'\sin\omega t)=
     (-\dot x'\sin\omega t+\dot y'\cos\omega t)-
-    \omega X
+    \omega x''
 $$
 
 $$
-    \dot Z=\dot z'
+    \dot z''=\dot z'
 $$
 
 となる。そして、もう一度微分すると
 
 $$
-    \ddot X=
+    \ddot x''=
     (\ddot x'\cos\omega t+\ddot y'\sin\omega t)+
     \omega(-\dot x'\sin\omega t+\dot y'\cos\omega t)+
-    \omega\dot Y=
+    \omega\dot y''=
     (\ddot x'\cos\omega t+\ddot y'\sin\omega t)+
-    2\omega\dot Y+\omega^2X
+    2\omega\dot y''+\omega^2x''
 $$
 $$
-    \ddot Y=
+    \ddot y''=
     (-\ddot x'\sin\omega t+\ddot y'\cos\omega t)-
     \omega(\dot x'\cos\omega t+\dot y'\sin\omega t)-
     \omega\dot x'=
     (-\ddot x'\sin\omega t+\ddot y'\cos\omega t)-
-    2\omega\dot X+\omega^2Y
+    2\omega\dot x''+\omega^2y''
 $$
 $$
-    \ddot Z=\ddot z'
+    \ddot z''=\ddot z'
 $$ 
 
 となる。慣性系 K では $m\ddot x'=F'_x,\ m\ddot y'=F'_y,\ m\ddot z'=F'_z$ が成り立つ。したがって
@@ -99,40 +99,40 @@ $$
 $$
     m(\ddot x'\cos\omega t+\ddot y'\sin\omega t)=
     F'_x\cos\omega t+F'_y\sin\omega t=
-    F_X
+    F_x''
 $$
 $$
     m(-\ddot x'\sin\omega t+\ddot y'\cos\omega t)=
-    F_Y
+    F_y''
 $$
 
 である。これを上の2式に代入して $m$ をかけると、K' での運動方程式は
 
 $$
 \begin{aligned}
-    m\ddot X&=
-    F_X+2m\omega\,\dot Y+m\omega^2X\\
-    m\ddot Y&=
-    F_Y-2m\omega\,\dot X+m\omega^2Y\\
-    m\ddot Z&=
-    F_Z
+    m\ddot x''&=
+    F_x''+2m\omega\,\dot y''+m\omega^2x''\\
+    m\ddot y''&=
+    F_y''-2m\omega\,\dot x''+m\omega^2y''\\
+    m\ddot z''&=
+    F_z''
 \end{aligned}
 $$
 
 となる。回転座標系で運動を見ると、実際に働く力 $F$ のほかに、2種類の項が加わったように見える。
 
-- **コリオリ力** $\bigl(2m\omega\dot Y,\ -2m\omega\dot X,\ 0\bigr)$：速度 $(\dot X,\dot Y)$ と内積をとると $2m\omega(\dot X\dot Y-\dot Y\dot X)=0$ になるので、速度に垂直な向きである。回転座標系で動いている物体にだけ働き、仕事をしない。
-- **遠心力** $\bigl(m\omega^2X,\ m\omega^2Y,\ 0\bigr)$：回転軸（$Z$ 軸）から遠ざかる向きで、大きさは軸からの距離 $\sqrt{X^2+Y^2}$ に比例する。止まっている物体にも働く。
+- **コリオリ力** $\bigl(2m\omega\dot y'',\ -2m\omega\dot x'',\ 0\bigr)$：速度 $(\dot x'',\dot y'')$ と内積をとると $2m\omega(\dot x''\dot y''-\dot y''\dot x'')=0$ になるので、速度に垂直な向きである。回転座標系で動いている物体にだけ働き、仕事をしない。
+- **遠心力** $\bigl(m\omega^2x'',\ m\omega^2y'',\ 0\bigr)$：回転軸（$z''$ 軸）から遠ざかる向きで、大きさは軸からの距離 $\sqrt{x''^2+y''^2}$ に比例する。止まっている物体にも働く。
 
 これらは、物体どうしの相互作用から生じる力ではなく、回転する座標系から見たために現れる**慣性力**（見かけの力）である。コリオリ力の成分を、$\boldsymbol{\omega}=(0,0,\omega)$ と速度 $\boldsymbol{v}'$ の外積 $-2m\boldsymbol{\omega}\times\boldsymbol{v}'$ の成分と見比べると、一致することが確認できる。
 
 
 **地球に当てはめる**　地上の座標系を、地球の自転とともに回る座標系とみなす（地球の公転は無視する）。自転の角速度の大きさは $\omega=2\pi/(1\text{恒星日})\approx7.29\times10^{-5}\ \mathrm{rad/s}$ である。ここでは自転軸が $z$ 軸ではなく傾いているので、座標軸をとり直す。
 
-まず、(4) 式の $(x',y',z')$ を、自転軸に沿った座標 $(X,Y,Z)$ に読み替える。$Z$ 軸を自転軸（北極の向き）、$X$ 軸を観測点での東向きにとり、$Y$ 軸は右手系になるように選ぶ。すると (4) 式のコリオリ力は
+まず、(4) 式の $(x',y',z')$ を、自転軸に沿った座標 $(x'',y'',z'')$ に読み替える。$z''$ 軸を自転軸（北極の向き）、$x''$ 軸を観測点での東向きにとり、$y''$ 軸は右手系になるように選ぶ。すると (4) 式のコリオリ力は
 
 $$
-\text{コリオリ力}=\bigl(2m\omega\dot Y,\ -2m\omega\dot X,\ 0\bigr)
+\text{コリオリ力}=\bigl(2m\omega\dot y'',\ -2m\omega\dot x'',\ 0\bigr)
 $$
 
 となる。
@@ -140,24 +140,24 @@ $$
 次に、これを地上の座標 $(x,y,z)$（東向きに $x$、北向きに $y$、鉛直上向きに $z$）で表す。緯度を $\varphi$ とする。自転軸は子午面（南北と鉛直を含む面）の中にあり、地上から見ると、北向きに $\cos\varphi$、鉛直上向きに $\sin\varphi$ の割合で伸びている。東向きの軸は共通なので、速度の成分は
 
 $$
-\dot X=\dot x,\qquad
-\dot Y=\dot y\sin\varphi-\dot z\cos\varphi,\qquad
-\dot Z=\dot y\cos\varphi+\dot z\sin\varphi
+\dot x''=\dot x,\qquad
+\dot y''=\dot y\sin\varphi-\dot z\cos\varphi,\qquad
+\dot z''=\dot y\cos\varphi+\dot z\sin\varphi
 $$
 
-と変換される。逆に、自転軸に沿った成分 $(V_X,V_Y,V_Z)$ をもつ量の、地上の成分は
+と変換される。逆に、自転軸に沿った成分 $(V_x'',V_y'',V_z'')$ をもつ量の、地上の成分は
 
 $$
-V_x=V_X、V_y=V_Y\sin\varphi+V_Z\cos\varphi、V_z=-V_Y\cos\varphi+V_Z\sin\varphi
+V_x=V_x''、V_y=V_y''\sin\varphi+V_z''\cos\varphi、V_z=-V_y''\cos\varphi+V_z''\sin\varphi
 $$
 
-である。これをコリオリ力 $(V_X,V_Y,V_Z)=(2m\omega\dot Y,\,-2m\omega\dot X,\,0)$ に当てはめると、
+である。これをコリオリ力 $(V_x'',V_y'',V_z'')=(2m\omega\dot y'',\,-2m\omega\dot x'',\,0)$ に当てはめると、
 
 $$
 \begin{aligned}
-V_x&=2m\omega\dot Y=2m\omega\,(\dot y\sin\varphi-\dot z\cos\varphi)\\
-V_y&=-2m\omega\dot X\sin\varphi=-2m\omega\sin\varphi\,\dot x\\
-V_z&=2m\omega\dot X\cos\varphi=2m\omega\cos\varphi\,\dot x
+V_x&=2m\omega\dot y''=2m\omega\,(\dot y\sin\varphi-\dot z\cos\varphi)\\
+V_y&=-2m\omega\dot x''\sin\varphi=-2m\omega\sin\varphi\,\dot x\\
+V_z&=2m\omega\dot x''\cos\varphi=2m\omega\cos\varphi\,\dot x
 \end{aligned}
 $$
 
