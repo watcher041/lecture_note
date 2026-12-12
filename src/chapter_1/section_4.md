@@ -79,24 +79,28 @@ $$
     (\omega y'',-\omega x'',0)
 $$
 
-とおくと、このベクトルは
+とおくと、このベクトルは $\bm{r}=(x'',y'',z'')$ として
 
 $$
-    \bm{v}_{\mathrm{rel}}\cdot\bm{v}_{\mathrm{rel}}=
-    (\omega |\bm{r}|)^2、
+    |\bm{v}_{\mathrm{rel}}|=
+    \omega |\bm{r}|、
     \bm{v}_{\mathrm{rel}}\cdot\bm{r}=0
 $$
 
-というような性質を満たすことから、外積の形をしているものと予想される。例えば、ベクトル $\bm{a},\bm{b}$ が以下の図のようになっており
+という性質を満たすことから、外積の形をしていることが予想される。例えば、ベクトル $\bm{a},\bm{b}$ が以下の図のように角度 $\theta$ をなしていて
 $$
-    \bm{a}=(a_x,a_y,a_z)、\bm{b}=(b_x,b_y,b_z)
+    \bm{a}=(a_x,a_y,a_z)、
+    \bm{b}=(b_x,b_y,b_z)、
+    \bm{a}\cdot\bm{b}=
+    |\bm{a}||\bm{b}|\cos\theta
 $$
 
-とすると、外積 $\bm{b}$ は以下の形で表される。
+となっているものとすると、外積 $\bm{b}$ に関して以下の関係式が成り立つ。
 
 $$
     \bm{c}=\bm{a}\times\bm{b}=
-    (a_yb_z-a_zb_y,a_zb_x-a_xb_z,a_xb_y-a_yb_x)
+    (a_yb_z-a_zb_y,a_zb_x-a_xb_z,a_xb_y-a_yb_x)、
+    |\bm{c}|=|\bm{a}||\bm{b}|\sin\theta
 $$
 
 <p align="center">
@@ -105,16 +109,32 @@ $$
         src="images/cross_product.png">
 </p>
 
-試しに以下のように置いてみると、$\bm{c}=\bm{v}_{\mathrm{rel}}$ となることが分かる（ここで $\bm{\omega}$ は角速度ベクトルである）。そのため、$\bm{v}_{\mathrm{rel}}$ は外積の式に当てはめることで $\bm{v}_{\mathrm{rel}}=\bm{r}\times\bm{\omega}$ となる。
+試しに、角速度ベクトル $\omega$ を導入して
 
 $$
     \bm{a}=\bm{r}=(x'',y'',z'')、
     \bm{b}=\bm{\omega}=(0,0,\omega)
 $$
 
+と置いてみると、これらの外積は
 
+$$
+    \bm{c}=
+    \bm{r}\times\bm{\omega}=
+    (\omega y'',-\omega x'',0)=
+    \bm{v}_{\mathrm{rel}}
+$$
 
-そして、もう一度微分すると
+というように $\bm{v}_{\mathrm{rel}}$ と一致していることが分かる。また、$\bm{v}_{\mathrm{rel}}\cdot\bm{r}=0$ である（直交している）ことからなす角は $\theta=\pi/2$ になり、
+
+$$
+    |\bm{c}|=
+    |\bm{r}||\bm{\omega}|\sin\frac{\pi}{2}=
+    \omega|\bm{r}|、
+    |\bm{\omega}|=\omega
+$$
+
+も満たしていることが分かる。このことを踏まえて、改めて速度をもう一度微分すると
 
 $$
     \ddot x''=
