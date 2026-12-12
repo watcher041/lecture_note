@@ -79,11 +79,12 @@ $$
     (\omega y'',-\omega x'',0)
 $$
 
-とおくと、このベクトルは $\bm{r}=(x'',y'',z'')$ として
+とおくと、このベクトルは $\bm{r}=(x'',y'',z'')$ として $\bm{r}$ と $z''$ 軸のなす角を $\theta$ とすると
 
 $$
     |\bm{v}_{\mathrm{rel}}|=
-    \omega |\bm{r}|、
+    \omega \sqrt{x''^2+y''^2}=
+    \omega|\bm{r}|\sin\theta、
     \bm{v}_{\mathrm{rel}}\cdot\bm{r}=0
 $$
 
@@ -125,13 +126,13 @@ $$
     \bm{v}_{\mathrm{rel}}
 $$
 
-というように $\bm{v}_{\mathrm{rel}}$ と一致していることが分かる。また、$\bm{v}_{\mathrm{rel}}\cdot\bm{r}=0$ である（直交している）ことからなす角は $\theta=\pi/2$ になり、
+というように $\bm{v}_{\mathrm{rel}}$ と一致していることが分かる。また、外積の大きさについても
 
 $$
     |\bm{c}|=
     |\bm{v}_{\mathrm{rel}}|=
-    |\bm{r}||\bm{\omega}|\sin\frac{\pi}{2}=
-    \omega|\bm{r}|、
+    |\bm{r}||\bm{\omega}|\sin\theta=
+    \omega|\bm{r}|\sin\theta、
     |\bm{\omega}|=\omega
 $$
 
