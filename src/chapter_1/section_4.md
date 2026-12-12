@@ -129,6 +129,7 @@ $$
 
 $$
     |\bm{c}|=
+    |\bm{v}_{\mathrm{rel}}|=
     |\bm{r}||\bm{\omega}|\sin\frac{\pi}{2}=
     \omega|\bm{r}|、
     |\bm{\omega}|=\omega
