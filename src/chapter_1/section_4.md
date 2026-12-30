@@ -7,11 +7,11 @@
 
 糸の張力 $F_T$ は支点向き、すなわち $-\bm r/l$ の向きに働くので、運動方程式は
 
-$$m\frac{\mathrm{d}^2\bm r}{\mathrm{d}t^2} = -\frac{F_T}{l}\,\bm r - mg\,\hat{\bm z}、x^2+y^2+z^2 = l^2$$
+$$m\dd{^2\bm r}{t^2} = -\frac{F_T}{l}\,\bm r - mg\,\hat{\bm z}、x^2+y^2+z^2 = l^2$$
 
 である（$\hat{\bm z}$ は $z$ 方向の単位ベクトル）。振れが小さいとき、$|x|,\ |y| \ll l$ なので $z \approx -l$ であり、張力は $F_T \approx mg$ としてよい。このとき水平成分は
 
-$$\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = -\omega_0^2\,x、\frac{\mathrm{d}^2y}{\mathrm{d}t^2} = -\omega_0^2\,y\qquad\left(\omega_0=\sqrt{\frac{g}{l}}\right)$$
+$$\dd{^2x}{t^2} = -\omega_0^2\,x、\dd{^2y}{t^2} = -\omega_0^2\,y\qquad\left(\omega_0=\sqrt{\frac{g}{l}}\right)$$
 
 となる。$x$ と $y$ は互いに独立な、同じ角振動数の単振動である。たとえば $x$ 方向に $a$ だけ引いて静かに放すと
 
@@ -224,30 +224,17 @@ $$
 $$
     \bm{F}_{\mathrm{cen}}=
     m(\bm{\omega}\times\bm{v}_\mathrm{rel})=
-    m\bm{\omega}\times(\bm{r}\times\bm{\omega})
+    m\LR{\bm{\omega}\times(\bm{r}\times\bm{\omega})}
 $$
 
+微小振動では $\dot z$ は $\dot x,\ \dot y$ に比べてずっと小さいので $\dot z$ を含む項は無視でき、$z$ 方向の項は重力や張力に比べて極めて小さいので無視できる。（遠心力も小さく、重力加速度 $g$ の中に含めて考えてよい。）残るのは水平成分で、
 
-
-
-
-
-
-角速度 $\bm\omega$ で回転する座標系では、運動方程式に慣性力が加わり、速度 $\bm v$ の物体には
-
-$$\bm F_{\mathrm{C}} = -2m\,\bm\omega\times\bm v$$
-
-のコリオリ力が働く。ここで地上の座標を、東向きに $x$、北向きに $y$、鉛直上向きに $z$ とし、緯度を $\varphi$ とする。地球の自転の角速度の大きさを $\omega = 2\pi/(1\text{恒星日}) \approx 7.29\times10^{-5}\ \mathrm{rad/s}$ とすると、
-
-$$\bm\omega = \omega\,(0,\ \cos\varphi,\ \sin\varphi)$$
-
-である。これを使ってコリオリ力の成分を計算すると、
-
-$$\frac{\bm F_{\mathrm{C}}}{m} = \left(2\omega\sin\varphi\,\dot y - 2\omega\cos\varphi\,\dot z,\ \ -2\omega\sin\varphi\,\dot x,\ \ 2\omega\cos\varphi\,\dot x\right)$$
-
-となる。微小振動では $\dot z$ は $\dot x,\ \dot y$ に比べてずっと小さいので $\dot z$ を含む項は無視でき、$z$ 方向の項は重力や張力に比べて極めて小さいので無視できる。（遠心力も小さく、重力加速度 $g$ の中に含めて考えてよい。）残るのは水平成分で、
-
-$$\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = -\omega_0^2x + 2\omega_z\,\dot y、\frac{\mathrm{d}^2y}{\mathrm{d}t^2} = -\omega_0^2y - 2\omega_z\,\dot x、\omega_z \equiv \omega\sin\varphi$$
+$$
+    \dd{^2x''}{t^2}=
+    -\omega_0^2x'' + 2\omega\dot y''、
+    \dd{^2y''}{t^2}= 
+    -\omega_0^2y'' - 2\omega\,\dot x''
+$$
 
 となる。
 
@@ -286,3 +273,6 @@ $$T_{\mathrm{F}} = \frac{2\pi}{\omega\sin\varphi} = \frac{1\text{恒星日}}{\si
 である。極（$\varphi = 90^\circ$）では約1日、緯度 $35^\circ$ では $\sin 35^\circ \approx 0.57$ なので約42時間かかる。
 
 なお、慣性系から見ると、振り子は同じ鉛直面内で振動し続けているだけで、その面の下で地球が自転している。地上にいる私たちから見ると、この面が逆向きに回って見える。
+
+
+地球の自転の角速度の大きさを $\omega = 2\pi/(1\text{恒星日}) \approx 7.29\times10^{-5}\ \mathrm{rad/s}$
