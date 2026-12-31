@@ -31,24 +31,24 @@ $$x = a\cos\omega_0 t、y = 0$$
 
 $$
     x'=x、
-    y'=y\cos\alpha+z\sin\alpha、
-    z'=-y\sin\alpha+z\cos\alpha
+    y'=y\cos\alpha-z\sin\alpha、
+    z'=y\sin\alpha+z\cos\alpha
 $$
 
 であり、$\alpha$ は緯度 $\varphi$ と $\alpha=\pi/2-\varphi$ という関係にあるため、
 
 $$
     x'=x、
-    y'=y\sin\varphi+z\cos\varphi、
-    z'=-y\cos\varphi+z\sin\varphi
+    y'=y\sin\varphi-z\cos\varphi、
+    z'=y\cos\varphi+z\sin\varphi
 $$
 
 となる。力の成分 $(F'_x,F'_y,F'_z)$ についても同じ式で変換される。また、$\varphi$ は定数なので時間で2回微分した $\ddot{y}$ なども同じ式で変換され、
 
 $$
     m\ddot{y'}=
-    m(\ddot y\sin\varphi+\ddot z\cos\varphi)=
-    F_y\sin\varphi+F_z\cos\varphi=F'_y
+    m(\ddot y\sin\varphi-\ddot z\cos\varphi)=
+    F_y\sin\varphi-F_z\cos\varphi=F'_y
 $$
 
 となる。$x',z'$ についても同様なので、$m\ddot{x'}=F'_x$、$m\ddot{z'}=F'_z$ が成り立つ。そのため、運動方程式の形が変わらず慣性系となっていることが分かる。これを踏まえた上で、次に置き換えた慣性系を K として座標系 K' を K と原点を共有しており $z'$ 軸のまわりに一定の角速度 $\omega$ で回転する座標 $(x'',y'',z'')$ で見ているものとする。
