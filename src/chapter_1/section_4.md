@@ -299,15 +299,24 @@ $$
 
 となる。ここで $u = r\mathrm{e}^{-\mathrm{i}\omega t}$ と置くと、
 
-$$\ddot r + \left(\omega_0^2 + \omega ^2\right)r = 0$$
+$$
+    \ddot r + 
+    \left(\omega_0^2 + \omega ^2\right)r = 0
+$$
 
 となり、$r$ は単振動の方程式を満たす。$\omega  \ll \omega_0$ なので $r$ の角振動数は $\omega_0$ とみなしてよい。初期条件として、$x$ 軸方向（東）に $a$ だけ引いて静かに放す場合、$u(0)=a$、$\dot u(0)=0$ であり、解は
 
-$$u(t) \approx a\cos(\omega_0t)\,\mathrm{e}^{-\mathrm{i}\omega t}$$
+$$
+    u(t) \approx a\cos(\omega_0t)\,
+    \mathrm{e}^{-\mathrm{i}\omega t}
+$$
 
 となる。実部と虚部に分けると、
 
-$$x(t) = a\cos\omega_0t\cdot\cos\omega t、y(t) = -a\cos\omega_0t\cdot\sin\omega t$$
+$$
+    x''(t) = a\cos\omega_0t\cdot\cos\omega t、
+    y''(t) = -a\cos\omega_0t\cdot\sin\omega t
+$$
 
 である。
 
