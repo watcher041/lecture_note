@@ -318,7 +318,14 @@ $$
     y''(t) = -a\cos\omega_0t\cdot\sin\omega t
 $$
 
-である。
+である。また、$r$ の値も $u$ が複素数であるから
+
+$$
+    r=\sqrt{uu^{*}}=
+    a\cos(\omega_0t)
+$$
+
+となるため、伸び縮みしつつ時計回りに回る軌道をすることが分かる。
 
 <p align="center">
     <img width="30%" 
