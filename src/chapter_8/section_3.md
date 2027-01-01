@@ -7,7 +7,7 @@
 
 <p align="center">
     <img width="70%"
-        src="images/hydrogen_spectrum.png">
+        src="images/hydrogen_spectrum.svg">
 </p>
 
 　この水素の線の並び方を数式的に表すことに成功したのはスイスの中学校の先生Balmerの手柄である（1885年）。彼は可視部にある4本のスペクトル線 H$_\alpha$、H$_\beta$、H$_\gamma $及び H$_\delta$ の波長がそれぞれ
@@ -35,7 +35,7 @@ $$
 
 <p align="center">
     <img width="70%"
-        src="images/na_spectrum.png">
+        src="images/na_spectrum.svg">
 </p>
 
 特に、公式中の $R$ は原子の種類によらない不変定数（**Rydbergの定数**）であり
@@ -67,7 +67,7 @@ $$
 というように対応しており、水素の場合で図にまとめると以下のようになる（$m$が4以上の波長は省略している）。
 <p align="center">
     <img width="70%"
-        src="images/spectrum_1234.png">
+        src="images/spectrum_1234.svg">
 </p>
 
 　このように、スペクトルの波長は連続しておらず離散的な値をとることが分かる。これについては光の粒子説で述べたことが関係していると考えられる。具体的には、空洞輻射での光のエネルギーが
