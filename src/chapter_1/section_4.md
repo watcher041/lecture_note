@@ -307,6 +307,7 @@ $$
 となり、$r$ は単振動の方程式を満たす。$\omega  \ll \omega_0$ なので $r$ の角振動数は $\omega_0$ とみなしてよい。初期条件として、$x$ 軸方向（東）に $a$ だけ引いて静かに放す場合、$u(0)=a$、$\dot u(0)=0$ であり、解は
 
 $$
+    r\approx a\cos(\omega_0t)、
     u(t) \approx a\cos(\omega_0t)\,
     \mathrm{e}^{-\mathrm{i}\omega t}
 $$
@@ -314,35 +315,19 @@ $$
 となる。実部と虚部に分けると、
 
 $$
-    x''(t) = a\cos\omega_0t\cdot\cos\omega t、
-    y''(t) = -a\cos\omega_0t\cdot\sin\omega t
+    x''(t) \approx a\cos\omega_0t\cdot\cos\omega t、
+    y''(t) \approx -a\cos\omega_0t\cdot\sin\omega t
 $$
 
-である。また、$r$ の値も $u$ が複素数であるから
-
-$$
-    r=\sqrt{uu^{*}}=
-    a\cos(\omega_0t)
-$$
-
-となるため、伸び縮みしつつ時計回りに回る軌道をすることが分かる。
+である。この解は、$\cos\omega_0t$ で往復運動しながら、その運動の向きが $x$ 軸から角度 $-\omega t$ だけ回転していくことを表す。
 
 <p align="center">
     <img width="30%" 
     src="images/foucault_path_plane.svg">
 </p>
 
-**結果の解釈**　この解は、$\cos\omega_0t$ で往復運動しながら、その運動の向きが $x$ 軸から角度 $-\omega t$ だけ回転していくことを表す。つまり、振動面は一定の角速度
-
-$$\omega  = \omega\sin\varphi$$
-
-で回転する。北半球では（上から見て）時計回り、南半球では反時計回りで、赤道では回転しない。振動面が一周する時間は
+北半球では（上から見て）時計回り、南半球では反時計回りで、赤道では回転しない。振動面が一周する時間は
 
 $$T_{\mathrm{F}} = \frac{2\pi}{\omega\sin\varphi} = \frac{1\text{恒星日}}{\sin\varphi}$$
 
-である。極（$\varphi = 90^\circ$）では約1日、緯度 $35^\circ$ では $\sin 35^\circ \approx 0.57$ なので約42時間かかる。
-
-なお、慣性系から見ると、振り子は同じ鉛直面内で振動し続けているだけで、その面の下で地球が自転している。地上にいる私たちから見ると、この面が逆向きに回って見える。
-
-
-地球の自転の角速度の大きさを $\omega = 2\pi/(1\text{恒星日}) \approx 7.29\times10^{-5}\ \mathrm{rad/s}$
+である。極（$\varphi = 90^\circ$）では約1日、緯度 $35^\circ$ では $\sin 35^\circ \approx 0.57$ なので約42時間かかる。なお、慣性系から見ると、振り子は同じ鉛直面内で振動し続けているだけで、その面の下で地球が自転している。地上にいる私たちから見ると、この面が逆向きに回って見える。地球の自転の角速度の大きさを $\omega = 2\pi/(1\text{恒星日}) \approx 7.29\times10^{-5}\ \mathrm{rad/s}$
