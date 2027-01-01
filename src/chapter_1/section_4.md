@@ -285,26 +285,23 @@ $$
     -\omega_0^2x'' + 2\omega\dot y''、
     \dd{^2y''}{t^2}= 
     -\omega_0^2y'' - 2\omega\,\dot x''、
-
 $$
 
-となる。
+となる。この式は $x''$ と $y''$ が絡み合っているので、複素数 $u = x'' + \mathrm{i}y''$ を使ってまとめる。第1式と第2式の $\mathrm{i}$ 倍を足すと、
 
-**方程式を解く**　$x$ と $y$ が絡み合っているので、複素数 $u = x + \mathrm{i}y$ を使ってまとめる。第1式と第2式の $\mathrm{i}$ 倍を足すと、
+$$
+    \ddot u = 
+    -\omega_0^2u - 2\mathrm{i} \omega \dot u
+    \rightarrow
+    \ddot u + 2\mathrm{i}\,
+    \omega \dot u + \omega_0^2u = 0
+$$
 
-$$\ddot u = -\omega_0^2u - 2\mathrm{i}\,\omega \dot u$$
+となる。ここで $u = r\mathrm{e}^{-\mathrm{i}\omega t}$ と置くと、
 
-つまり
+$$\ddot r + \left(\omega_0^2 + \omega ^2\right)r = 0$$
 
-$$\ddot u + 2\mathrm{i}\,\omega \dot u + \omega_0^2u = 0$$
-
-となる。ここで $u = \mathrm{e}^{-\mathrm{i}\omega t}\,w$ と置くと、
-
-$$\ddot w + \left(\omega_0^2 + \omega ^2\right)w = 0$$
-
-となり、$w$ は単振動の方程式を満たす。$\omega  \ll \omega_0$ なので $w$ の角振動数は $\omega_0$ とみなしてよい。
-
-初期条件として、$x$ 軸方向（東）に $a$ だけ引いて静かに放す場合、$u(0)=a$、$\dot u(0)=0$ であり、解は
+となり、$r$ は単振動の方程式を満たす。$\omega  \ll \omega_0$ なので $r$ の角振動数は $\omega_0$ とみなしてよい。初期条件として、$x$ 軸方向（東）に $a$ だけ引いて静かに放す場合、$u(0)=a$、$\dot u(0)=0$ であり、解は
 
 $$u(t) \approx a\cos(\omega_0t)\,\mathrm{e}^{-\mathrm{i}\omega t}$$
 
@@ -313,6 +310,11 @@ $$u(t) \approx a\cos(\omega_0t)\,\mathrm{e}^{-\mathrm{i}\omega t}$$
 $$x(t) = a\cos\omega_0t\cdot\cos\omega t、y(t) = -a\cos\omega_0t\cdot\sin\omega t$$
 
 である。
+
+<p align="center">
+    <img width="30%" 
+    src="images/foucault_path_plane.svg">
+</p>
 
 **結果の解釈**　この解は、$\cos\omega_0t$ で往復運動しながら、その運動の向きが $x$ 軸から角度 $-\omega t$ だけ回転していくことを表す。つまり、振動面は一定の角速度
 
