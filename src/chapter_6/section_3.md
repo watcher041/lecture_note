@@ -5,7 +5,7 @@
 
 <p align="center">
     <img width="60%"
-        src="images/hot_bath.png">
+        src="images/hot_bath.svg">
 </p>
 
 ここでの容器系の状態を見てみると、熱力学第一法則と第二法則により

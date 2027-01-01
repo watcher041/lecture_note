@@ -52,7 +52,7 @@ $$
 1. <u>事象1（水平な地面に置かれた物体）</u>
 
     <p align="center">
-        <img width="50%" src="images/translational_motion.png">
+        <img width="50%" src="images/translational_motion.svg">
     </p>
 
     　何もしていない状態だと静止し続ける。そこに上図のように力をかけ続けると動き始め、この様子を運動方程式を用いてみる。
@@ -80,7 +80,7 @@ $$
 1. <u>事象2（事象1と同様な状況で角度 $\theta$ だけ傾けて力をかけた場合）</u>
 
     <p align="center">
-        <img width="50%" src="images/translational_motion_theta.png">
+        <img width="50%" src="images/translational_motion_theta.svg">
     </p>
 
     先ほどと同様な考え方で
@@ -99,7 +99,7 @@ $$
 1. <u>事象3（落下運動）</u>
 
     <p align="center">
-        <img width="30%" src="images/falling_motion.png">
+        <img width="30%" src="images/falling_motion.svg">
     </p>
 
     　物体を持ち上げて離すと落下するわけだが、このとき重力 $F_G$ （地球と物体の間に働く万有引力の一種）が働いている。そのため、このときの運動方程式は以下の形になることが分かる。
@@ -138,7 +138,7 @@ $$
     $$
 
     <p align="center">
-        <img width="50%" src="images/translational_motion_theta2.png">
+        <img width="50%" src="images/translational_motion_theta2.svg">
     </p>
 
 　以上のように、運動を観測することでどのような力が働いているのか予測することが可能ではあるが、実際にどのような値をとるかは調べる必要が出てくる。例えば、摩擦力 $F_W$ の場合は先ほどの $x$ 方向の運動方程式において

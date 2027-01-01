@@ -7,7 +7,7 @@
 
 <p align="center">
     <img width="40%"
-        src="images/newton_refraction.png">
+        src="images/newton_refraction.svg">
 </p>
 
 上図に示すように、屈折率 $n_1$ の媒質と $n_2$ の媒質とが 平面$XX$ を境にして接続しているとする。1本の（単色）光線がAからBに進んでいくとき、その進路AOBは、Snellの法則
@@ -53,7 +53,7 @@ $$
 
 <p align="center">
     <img width="40%"
-        src="images/huygens_refraction.png">
+        src="images/huygens_refraction.svg">
 </p>
 
 このとき屈折する前後の波長の関係は、媒質1の中での波の波長を $\lambda_1$ 、媒質2の中でのそれを $\lambda_2$ とすると、

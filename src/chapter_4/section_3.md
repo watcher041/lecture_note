@@ -5,10 +5,10 @@
 
 <table>
 <tr align="center"><td>
-    <img width = "80%" src="images/humaneye.png">
+    <img width = "80%" src="images/humaneye.svg">
 </td>
 <td>
-    <img width = "80%" src="images/cameraeye.png">
+    <img width = "80%" src="images/cameraeye.svg">
 </td></tr>
 </table>
 
@@ -17,7 +17,7 @@
 このことからも分かるように、レンズの仕組みを理解することが重要なため、順を追ってそのことについて述べていくことにする。まず曲面のガラスに光が当たるとどうなるかを考察してみる。曲面に光線があたると、光は以下の赤線のような軌道で反射をすると考えられる。
 
 <p align="center">
-    <img width="50%" src="images/curved_surface.png">
+    <img width="50%" src="images/curved_surface.svg">
 </p>
 
 今の場合、点Aから点Mを介して点Bへ通る状況を考えているが、同じように点Pを介しても点Bに到達することができる（どちらも、Fermatの原理で言う $\delta L(A,B)=0$ を満たす）。すると、これら2つの光学距離は同じものとなるため、以下の式が成り立つ。

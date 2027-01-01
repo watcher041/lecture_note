@@ -6,7 +6,7 @@
 <p align="center">
     <img width="50%"  
         style="background-color:white;"
-        src="images/split.png">
+        src="images/split.svg">
 </p>
 
 では内部領域がどのような変形をするのかを見ていくことにしよう。まず、内部領域と同じように正方形の物体を考え、片方だけに力をかけてしまうと移動してしまうので、もう片方にも同じ力をかけて固定したとする（回転もおきないように同じ直線状にかけたとする）。

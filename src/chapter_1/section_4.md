@@ -40,18 +40,18 @@ $$
 
 <p align="center">
     <img width="30%" 
-    src="images/train_pendulum_A.png">　　
+    src="images/train_pendulum_A.svg">　　
     <img width="30%" 
-    src="images/train_pendulum_B.png">
+    src="images/train_pendulum_B.svg">
 </p>
 
 では、地上はどうだろうか。地上は地球とともに地軸を中心として回転しているので、厳密には慣性系ではなく非慣性系となる。ただ、その影響は小さいため、これまでのように短い時間の運動を扱う場合は慣性系とみなしてよかった。フーコーの振り子では、その小さな影響が長い時間をかけて積み重なり、目に見える形で現れるのである。そのため、非慣性系（一つの軸を中心に回転している座標系）で運動方程式を記述する必要があることになる。それを進めていく前に、まず地上のある地点と地軸とのなす角を $\alpha$ として、$z$ 軸が地軸と一致するようにとりなおす。
 
  <p align="center">
     <img width="30%" 
-    src="images/axes_1_earth.png">　　
+    src="images/axes_1_earth.svg">　　
     <img width="30%" 
-    src="images/axes_2_tilt.png">
+    src="images/axes_2_tilt.svg">
 </p>
 
 ここで $x$ 軸のまわりに角 $\alpha$ だけ回した座標を $(x',y',z')$ とすると、
@@ -82,7 +82,7 @@ $$
 
 <p align="center">
     <img width="30%" 
-    src="images/axes_3_rotation.png">
+    src="images/axes_3_rotation.svg">
 </p>
 
 
@@ -158,7 +158,7 @@ $$
 <p align="center">
     <img height="200px"  
         style="background-color:white;"
-        src="images/cross_product.png">
+        src="images/cross_product.svg">
 </p>
 
 試しに、角速度ベクトル $\omega$ を導入して

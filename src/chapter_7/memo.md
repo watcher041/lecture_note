@@ -430,7 +430,7 @@ $$
 としていたが、ここで時間軸 $w$ と $x$ の内積について値を持つのは以下の図のような関係にあるためと考えられる。
 
 <p align="center">
-    <img width="40%" src="images/galilei_space.png">
+    <img width="40%" src="images/galilei_space.svg">
 </p>
 
 　次にLorentz変換の場合、変換式は以下の通りであった。
@@ -638,7 +638,7 @@ $$
 $$
 となり、座標も記載すると以下の図（ローデル図）の通りになる。
 <p align="center">
-    <img width="40%" src="images/lorentz_space.png">
+    <img width="40%" src="images/lorentz_space.svg">
 </p>
 　このように既存の座標系の基本ベクトル（$\bm{e}_x,\bm{e}_y,\bm{e}_z$など）から基底ベクトル $\bm{u}$ とその内積 $\bm{u}\cdot\bm{u}$ から基本ベクトルを求めることで変換前と後の座標系がどのような関係にあるか分かることになる。ただ、そもそも基底ベクトルは微小ベクトル $\mathrm{d}\bm{s}$ で関連つけられていたため、
 $$

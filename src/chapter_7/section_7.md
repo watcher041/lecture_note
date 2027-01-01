@@ -4,8 +4,8 @@
 前回までは、ベクトル成分と基底ベクトルが互いに逆の変換になっていることを述べたが、このことを分かりやすくするため今度は直交座標系 $(x,y)$ を角度 $\alpha$ だけ回転した座標系 $(x',y')$ に変換した場合を考えてみよう。
 
 <p align="center">
-    <img width="40%" src="images/rotate_before.png">　　　
-    <img width="22%" src="images/rotate_after.png">
+    <img width="40%" src="images/rotate_before.svg">　　　
+    <img width="22%" src="images/rotate_after.svg">
 </p>
 
 このとき上図のように、基底ベクトルについては座標軸と同じように回転するが、成分については右側にもあるように逆回転をさせたときのものと同じになる（このときベクトル自体が変化していないことに注意）。そのため、極座標 $(r,\theta)$ により直交座標系は
@@ -260,9 +260,9 @@ $$
 となるため、以下の図からも分かるように共変成分と反変成分は異なる値になることが分かる。
 
 <p align="center">
-    <img width="36%" src="images/oblique_covariant.png">
+    <img width="36%" src="images/oblique_covariant.svg">
     　　
-    <img width="40%" src="images/oblique_contravariance.png">
+    <img width="40%" src="images/oblique_contravariance.svg">
 </p>
 
 ここで、共変ベクトルについては各座標系に垂線を引いて読み取った値であることから、以下のような式が成り立つことが予想される。

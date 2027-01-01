@@ -62,7 +62,7 @@ $$
 
 <p align="center">
     <img width="70%"
-        src="images/compton_scattering.png">
+        src="images/compton_scattering.svg">
 </p>
 
 

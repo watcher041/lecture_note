@@ -15,7 +15,7 @@ $$
 
 <p align="center">
     <img height="200@x"
-        src="images/KK'.png">
+        src="images/KK'.svg">
 </p>
 
 この状況で、K' が光を用いてある地点 B にある時計が同期しているかを見た場合、時刻 $0$ で地点 A $(0,0,0)$ から光を出して時刻 $t'_B$ で地点 B $(x'_B,y'_B,z'_B)$ に到達し、そこから反射して時刻 $t'_C$ に地点 A に戻るため、以下の式が成り立つ。
@@ -24,7 +24,7 @@ $$
             justify-content: space-evenly;
             align-items: center;">
 
-<img height="150px" src="images/K'_motion.png">
+<img height="150px" src="images/K'_motion.svg">
 
 $$
     x'^2_B+y'^2_B+z'^2_B=c^2(t'_B-0)^2\\
@@ -39,7 +39,7 @@ $$
             justify-content: space-evenly;
             align-items: center;">
 
-<img height="150px" src="images/K_motion.png">
+<img height="150px" src="images/K_motion.svg">
 
 $$
     x^2_B+y^2_B+z^2_B=c^2(t_B-0)^2\\

@@ -14,7 +14,7 @@ $$
 というように書ける（$G$：重力定数）。
 
 <p align="center">
-    <img width="50%" src="images/2motion.png">
+    <img width="50%" src="images/2motion.svg">
 </p>
 
 そして、この２体の運動方程式を記載すると以下の通りとなる。
@@ -87,7 +87,7 @@ $$
 $$
 
 <p align="center">
-    <img width="40%" src="images/polar-2d.png">
+    <img width="40%" src="images/polar-2d.svg">
 </p>
 
 仮に二次元の場合で考えてみると、直交座標系 $x,y$ で記述すると

@@ -42,7 +42,7 @@ $$
 <p align="center">
     <img height="150px"  
         style="background-color:white;"
-        src="images/2d_polar_dr.png">
+        src="images/2d_polar_dr.svg">
 
 </p>
 
@@ -82,7 +82,7 @@ $$
 <p align="center">
     <img height="200px"  
         style="background-color:white;"
-        src="images/2d_v_rotate.png">
+        src="images/2d_v_rotate.svg">
 
 </p>
 
@@ -314,7 +314,7 @@ $$
 <p align="center">
     <img height="200px"  
         style="background-color:white;"
-        src="images/cross_product.png">
+        src="images/cross_product.svg">
 </p>
 
 試しに $\bm{a}=\bm{r},\bm{b}=\bm{F}$ として外積をとると、以下の通り $z$ 成分が先ほどの $N$ と一致していることが分かる。
@@ -449,7 +449,7 @@ $$
 <p align="center">
     <img height="200px"  
         style="background-color:white;"
-        src="images/3d_polar_dr.png">
+        src="images/3d_polar_dr.svg">
 </p>
 
 このことから、$r,\theta,\phi$ に対する速度 $v_r,v_{r_\theta},v_{r_\phi}$ は
@@ -566,11 +566,11 @@ $$
 <p align="center">
     <img height="150px"  
         style="background-color:white;"
-        src="images/3d_theta_rotate.png">
+        src="images/3d_theta_rotate.svg">
     　
     <img height="150px"  
         style="background-color:white;"
-        src="images/3d_phi_rotate.png">
+        src="images/3d_phi_rotate.svg">
 </p>
 
 ここで、$v_{x,y}$ については右図から $r\sin\theta$ が動径となっているため、試しに微分をとってみると
@@ -889,7 +889,7 @@ $$
 <p align="center">
     <img height="200px"  
         style="background-color:white;"
-        src="images/3d_centrifugal_force.png">
+        src="images/3d_centrifugal_force.svg">
 </p>
 
 $$

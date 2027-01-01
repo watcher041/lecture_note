@@ -16,7 +16,7 @@
 <p align="center">
     <img 
     width="80%" 
-    src="images/vector.png">
+    src="images/vector.svg">
 </p>
 
 互いの位置関係は実際、2つのベクトルから判明する。仮にAさんがCさんの位置を知らず、1のBに2を聞くと、直ちに3も判明してしまう（1と2を組み合わせたものが3になる）。
@@ -62,7 +62,7 @@ $$
 <p align="center">
     <img 
     width="70%" 
-    src="images/xyABC.png">
+    src="images/xyABC.svg">
 </p>
 すると、ベクトルをどのようにするかというと、$x$方向と$y$方向それぞれのほうから見た長さが判明すればよい。
 $$
@@ -108,7 +108,7 @@ $$
 <p align="center">
     <img 
     width="70%" 
-    src="images/aavector.png">
+    src="images/aavector.svg">
 </p>
 
 そうすると、右辺において一つが別のベクト $\vec{b}=(a_x,a_y)$ になった場合は
@@ -128,7 +128,7 @@ $$
 <p align="center">
     <img 
     width="70%" 
-    src="images/abvector.png">
+    src="images/abvector.svg">
 </p>
 一方で、余弦定理を用いると
 $$

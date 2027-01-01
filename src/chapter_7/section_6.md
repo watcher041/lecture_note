@@ -20,7 +20,7 @@ $$
 
 これをLorentz変換のところでも見せた時空図で描写すると以下のようになる。
 <p align="center">
-    <img width="40%" src="images/const.png">
+    <img width="40%" src="images/const.svg">
 </p>
 このことから、加速する座標への変換というのは曲がったものになることが予想される。この曲がった座標へ変換する理論としてRiemann幾何学というものがある。だが、この分野はかなり難解であるため、まずRiemann幾何学の記法について述べていくことにする。
 
@@ -53,8 +53,8 @@ $$
 というように表記を置き換えることになる。しかし、このままだと互いにどのような関係になっているか分からない（色々取りうる可能性がある）ため、例として以下の変換式に基づいて座標変換される場合を考えてみる。
 
 <p align="center">
-    <img width="40%" src="images/oblique_unit_vector.png">
-    <img width="42%" src="images/oblique_system.png">
+    <img width="40%" src="images/oblique_unit_vector.svg">
+    <img width="42%" src="images/oblique_system.svg">
 </p>
 
 $$
